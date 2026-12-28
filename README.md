@@ -1,5 +1,3 @@
-# EDA
-Cleaning data dan EDA
 # Airbnb Data Cleaning and Exploratory Data Analysis
 
 ## About the Project
@@ -18,10 +16,6 @@ This project focuses on analyzing Airbnb listing data through data cleaning and 
 
 - Python
 - Google Colab
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
 - Google Looker Studio
 - Google Sheets
 
@@ -63,7 +57,7 @@ The EDA process explores several aspects of Airbnb listings:
 
 An interactive dashboard was developed using Google Looker Studio to present key performance indicators (KPIs), visualizations, and interactive filters.
 
-Dashboard Link: [Insert your Looker Studio link]
+Dashboard Link: (https://datastudio.google.com/reporting/4369fdde-96eb-464d-bbec-32505366a54e)
 
 ## Conclusion
 
