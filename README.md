@@ -25,3 +25,6 @@ I am a Business Digital student with an interest in Data Analytics, Business Int
 - Exploratory Data Analysis (EDA)
 - Data Visualization
 - Interactive Dashboard
+- 
+Connect With Me
+- LinkIn: (https://www.linkedin.com/in/firyalhmra/)
