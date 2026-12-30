@@ -25,7 +25,7 @@ I am a Business Digital student with an interest in Data Analytics, Business Int
 - Exploratory Data Analysis (EDA)
 - Data Visualization
 - Interactive Dashboard
-https://datastudio.google.com/reporting/4369fdde-96eb-464d-bbec-32505366a54e
+(https://datastudio.google.com/reporting/4369fdde-96eb-464d-bbec-32505366a54e)
 
 📌 **E-Commerce Sales Perfomance**
 - Data Cleaning
