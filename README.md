@@ -34,5 +34,8 @@ I am a Business Digital student with an interest in Data Analytics, Business Int
 - Interactive Dashboard
 https://datastudio.google.com/reporting/9ac73bd9-e6a2-425b-9f1b-5efce03e3e97
 
-Connect With Me
+Let's sneek my portfolio
+https://firyalhmra.my.canva.site/
+
+Connect With Me on
 - LinkIn: (https://www.linkedin.com/in/firyalhmra/)
